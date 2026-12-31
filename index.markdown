@@ -9,6 +9,7 @@
     * [Крем Брюле (Creme Вrûlèe)](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/creme_brulee.html)
     * [Фруктовое cremeux](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/cremeux.html)
     * [Крем Дипломат](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/diplomat.html)
+    * [Крем Франжипан](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/frangipane.html)
     * [Крем Муслин](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/mousseline.html)
     * [Заварной или кондитерский крем. Патисьер](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/patissiere.html)
     * [Заварной крем для запекания](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/patissiere_baking.html)
