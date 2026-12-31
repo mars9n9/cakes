@@ -48,6 +48,7 @@
     * [Печенье alfajores](https://mars9n9.github.io/cakes/Проф%20рецепты/Печенье/alfajores.html)
     * [Имбирное печенье с мармеладом](https://mars9n9.github.io/cakes/Проф%20рецепты/Печенье/orange-ginger-cookies.html)
   * Пироги
+    * [Galette de Rois](https://mars9n9.github.io/cakes/Проф%20рецепты/Пироги/galette-de-rois.html)
     * [Шарлотка](https://mars9n9.github.io/cakes/Проф%20рецепты/Пироги/sharlotka.html)
   * Пирожные
     * [Пирожное “Картошка”](https://mars9n9.github.io/cakes/Проф%20рецепты/Пирожные/kartoshka.html)
