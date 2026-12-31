@@ -81,7 +81,7 @@
     * [Пряный кекс с брусникой](https://mars9n9.github.io/cakes/Разное/Кексы/lingon-cake.html)
     * [Испанский яблочный пирог с ромом \| Pastel de manzana con ron](https://mars9n9.github.io/cakes/Разное/Кексы/pastel_de_manzana.html)
     * [Перевернутый сливочный кекс с клубникой](https://mars9n9.github.io/cakes/Разное/Кексы/perevernutii-slivochnii-keks-s-klubnikoi.html)
-    * [raspberry-matcha](https://mars9n9.github.io/cakes/Разное/Кексы/raspberry-matcha.html)
+    * [Матча кекс с малиной](https://mars9n9.github.io/cakes/Разное/Кексы/raspberry-matcha.html)
   * Пироги
     * [Бретонский пирог на пиве](https://mars9n9.github.io/cakes/Разное/Пироги/breton-beer.html)
     * [Яблочный пирог с сырной корочкой из Чеддера](https://mars9n9.github.io/cakes/Разное/Пироги/cheddar-crusted-apple-pie.html)
