@@ -228,6 +228,7 @@
   * [Муссовые пирожные мимоза](https://mars9n9.github.io/cakes/Пирожные/mussovye-pirozhnye-mimoza.html)
   * [Новогодний Крокембуш](https://mars9n9.github.io/cakes/Пирожные/novogodniy-krokembush.html)
   * [Пирожное Клубника-Сметана](https://mars9n9.github.io/cakes/Пирожные/strawberry-sourcream.html)
+  * [Пирожное Шу шантильи](https://mars9n9.github.io/cakes/Пирожные/choux-chantilly.html)
   * [Пирожное лимонная картошка](https://mars9n9.github.io/cakes/Пирожные/pirozhnoe-limonnaya-kartoshka.html)
   * [Пирожное муравейник (классическая версия)](https://mars9n9.github.io/cakes/Пирожные/pirozhnoe-muraveynik-klassicheskaya-versiya.html)
   * [Пирожное муравейник (муссовое)](https://mars9n9.github.io/cakes/Пирожные/pirozhnoe-muraveynik-mussovoe.html)
