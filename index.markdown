@@ -20,7 +20,6 @@
     * [Крамбл](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/crumble.html)
     * [Помадка – фондант (fondant)](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/fondant.html)
     * [Изомальт: хранение и разогрев](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/izomalt.html)
-    * [Как сделать фисташковую пасту](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/kak-sdelat-fistashkovuyu-pastu.html)
     * [Карамелизованные орехи](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/karamelizovannye-orekhi.html)
     * [Марципан 50%](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/martsipan-50.html)
     * [Нейтральная глазурь](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/neutralglaze.html)
@@ -92,6 +91,7 @@
     * [Шоколадный мусс pâte à bomb](https://mars9n9.github.io/cakes/Базовый/Муссы/shokoladnyy-muss-pate-a-bombe.html)
     * [Шоколадный мусс](https://mars9n9.github.io/cakes/Базовый/Муссы/shokoladnyy-muss.html)
     * [Сырный мусс](https://mars9n9.github.io/cakes/Базовый/Муссы/syrnyy-muss.html)
+    * [Теория муссов](https://mars9n9.github.io/cakes/Базовый/Муссы/teoriya-mussov.html)
     * [Йогуртовый мусс](https://mars9n9.github.io/cakes/Базовый/Муссы/yogurtovyy-muss.html)
   * Песочное тесто
     * [Песочное тесто для тартов](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/pesochnoe-testo-dlya-tartov.html)
