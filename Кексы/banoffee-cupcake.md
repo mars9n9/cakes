@@ -1,6 +1,6 @@
 # Капкейки «Banoffee Pie»
 
-![Капкейки «Banoffee Pie»]()
+![Капкейки «Banoffee Pie»](../pics/cupcake.jpg)
 
 #### Ингредиенты
 

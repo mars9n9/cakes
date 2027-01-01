@@ -1,6 +1,6 @@
 # Капкейк «Tiramisu»
 
-![Капкейк «Tiramisu»](../pics/kapkeyk-tiramisu.jpg)
+![Капкейк «Tiramisu»](../pics/cupcake.jpg)
 
 #### Ингредиенты
 
