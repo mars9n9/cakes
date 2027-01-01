@@ -306,7 +306,6 @@
   * [Шоколадная тарталетка](https://mars9n9.github.io/cakes/Тарты/shokoladnaya-tartaletka.html)
   * [Шоколадный тарт с облепихой](https://mars9n9.github.io/cakes/Тарты/shokoladnyy-tart-s-oblepikhoy.html)
   * [Яблочный тарт](https://mars9n9.github.io/cakes/Тарты/yablochnyy-tart.html)
-  * [Яблочный тарт «Tatin´s Style»](https://mars9n9.github.io/cakes/Тарты/yablochnyy-tart-tatin-s-style.html)
 
 * Торты
   * [After Eight 2.0 и маленький бонус](https://mars9n9.github.io/cakes/Торты/after-eight-2-0.html)
