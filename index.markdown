@@ -67,28 +67,17 @@
     * [Французские мадлен](https://mars9n9.github.io/cakes/Базовый/Кексы/frantsuzskie-madlen.html)
     * [Канеле](https://mars9n9.github.io/cakes/Базовый/Кексы/kanele.html)
     * [Магдалены](https://mars9n9.github.io/cakes/Базовый/Кексы/magdaleny.html)
-  * Конфитюры
-    * [Апельсиновый (или лимонный) конфитюр](https://mars9n9.github.io/cakes/Базовый/Конфитюры/apelsinovyy-ili-limonnyy-konfityur.html)
-    * [Джемы и конфитюры](https://mars9n9.github.io/cakes/Базовый/Конфитюры/dzhemy-i-konfityury.html)
-    * [Фруктовый кули](https://mars9n9.github.io/cakes/Базовый/Конфитюры/fruktovyy-kuli.html)
-    * [Клубничный конфитюр с базиликом](https://mars9n9.github.io/cakes/Базовый/Конфитюры/klubnichnyy-konfityur-s-bazilikom.html)
-    * [Конфитюр из абрикосов с розмарином](https://mars9n9.github.io/cakes/Базовый/Конфитюры/konfityur-iz-abrikosov-s-rozmarinom.html)
-    * [Конфитюр из инжира с вермутом](https://mars9n9.github.io/cakes/Базовый/Конфитюры/konfityur-iz-inzhira-s-vermutom.html)
-    * [Конфитюр из клубники с базиликом](https://mars9n9.github.io/cakes/Базовый/Конфитюры/konfityur-iz-klubniki-s-bazilikom.html)
-    * [Конфитюр из манго и маракуйи](https://mars9n9.github.io/cakes/Базовый/Конфитюры/konfityur-iz-mango-i-marakuyi.html)
-    * [Конфитюр из сладкого перца](https://mars9n9.github.io/cakes/Базовый/Конфитюры/konfityur-iz-sladkogo-pertsa.html)
-    * [Конфитюр из слив с бренди](https://mars9n9.github.io/cakes/Базовый/Конфитюры/konfityur-iz-sliv-s-brendi.html)
-    * [Конфитюр из томатов](https://mars9n9.github.io/cakes/Базовый/Конфитюры/konfityur-iz-tomatov.html)
-    * [Конфитюр из вишни с вербеной](https://mars9n9.github.io/cakes/Базовый/Конфитюры/konfityur-iz-vishni-s-verbenoy.html)
-    * [Луковый конфитюр](https://mars9n9.github.io/cakes/Базовый/Конфитюры/lukovyy-konfityur.html)
-    * [Мармелад из тёмной сливы с каркадэ](https://mars9n9.github.io/cakes/Базовый/Конфитюры/marmelad-iz-temnoy-slivy-s-karkade.html)
-    * [Пастила из айвы (Codonyat)](https://mars9n9.github.io/cakes/Базовый/Конфитюры/pastila-iz-ayvy-codonyat.html)
-    * [Тыквенный конфитюр (Cabello de Angel)](https://mars9n9.github.io/cakes/Базовый/Конфитюры/tykvennyy-konfityur-cabello-de-angel.html)
   * Кремы
     * [Масляный крем с пралине](https://mars9n9.github.io/cakes/Базовый/Кремы/buttercream_praline.html)
     * [Карамельный крем с кофе](https://mars9n9.github.io/cakes/Базовый/Кремы/creme_caramel.html)
     * [Ганаш из ванили (макарон)](https://mars9n9.github.io/cakes/Базовый/Кремы/ganash-iz-vanili.html)
     * [Взбитый ганаш и кремё из шоколада Guanaja](https://mars9n9.github.io/cakes/Базовый/Кремы/vzbityy-ganash-i-kreme-guanaja.html)
+  * Макарон
+    * [Les Macarons, часть 2. Про начинки](https://mars9n9.github.io/cakes/Базовый/Макарон/les-macarons-chast-2-pro-nachinki.html)
+    * [Les Macarons работа над ошибками](https://mars9n9.github.io/cakes/Базовый/Макарон/les-macarons-rabota-nad-oshibkami.html)
+    * [Макарон на французской меренге](https://mars9n9.github.io/cakes/Базовый/Макарон/makaron-na-frantsuzskoy-merenge.html)
+    * [Макарон на итальянской меренге](https://mars9n9.github.io/cakes/Базовый/Макарон/makaron-na-italyanskoy-merenge.html)
+    * [Макарон с низким содержанием сахара](https://mars9n9.github.io/cakes/Базовый/Макарон/makaron-s-nizkim-soderzhaniem-sakhara.html)
   * [Меренги](https://mars9n9.github.io/cakes/Базовый/Меренги/ix.html)
     * [Французская Меренга](https://mars9n9.github.io/cakes/Базовый/Меренги/french_meringue.html)
     * [Фруктовая меренга](https://mars9n9.github.io/cakes/Базовый/Меренги/fruit_meringue.html)
@@ -99,7 +88,6 @@
     * [Фруктовый мусс для современного торта](https://mars9n9.github.io/cakes/Базовый/Муссы/fruktovyy-muss-dlya-sovremennogo-torta.html)
     * [Легкий мусс на черном шоколаде](https://mars9n9.github.io/cakes/Базовый/Муссы/legkiy-muss-na-chernom-shokolade.html)
     * [Мандариновая панна-котта](https://mars9n9.github.io/cakes/Базовый/Муссы/mandarinovaya-panna-kotta.html)
-    * [Панна-котта лайм базилик с клубникой](https://mars9n9.github.io/cakes/Базовый/Муссы/pannacotta.html)
     * [Простой фруктовый мусс](https://mars9n9.github.io/cakes/Базовый/Муссы/prostoy-fruktovyy-muss.html)
     * [Шоколадный мусс pâte à bomb](https://mars9n9.github.io/cakes/Базовый/Муссы/shokoladnyy-muss-pate-a-bombe.html)
     * [Шоколадный мусс](https://mars9n9.github.io/cakes/Базовый/Муссы/shokoladnyy-muss.html)
@@ -110,6 +98,10 @@
   * Слоеное тесто
     * [Инвертированное слоеное тесто](https://mars9n9.github.io/cakes/Базовый/Слоеное%20тесто/invertirovannoe-sloenoe-testo.html)
     * [Классическое слоеное тесто](https://mars9n9.github.io/cakes/Базовый/Слоеное%20тесто/klassicheskoe-sloenoe-testo.html)
+  * Шоколад
+    * [Краски на основе шоколада](https://mars9n9.github.io/cakes/Базовый/Шоколад/kraski-na-osnove-shokolada.html)
+    * [Пластичный шоколад](https://mars9n9.github.io/cakes/Базовый/Шоколад/plastichnyy-shokolad.html)
+    * [Введение в работу с шоколадом](https://mars9n9.github.io/cakes/Базовый/Шоколад/vvedenie-v-rabotu-s-shokoladom.html)
 
 * Галеты
   * [Галета абрикос-масло нуазетт](https://mars9n9.github.io/cakes/Галеты/galeta-abrikos-maslo-nuazett.html)
@@ -119,6 +111,7 @@
 * Десерты на тарелке
   * [Кофейнокарамельный бизкофлан](https://mars9n9.github.io/cakes/Десерты%20на%20тарелке/kofeyno-karamelnyy-bizkoflan.html)
   * [Mazarín de turrón](https://mars9n9.github.io/cakes/Десерты%20на%20тарелке/mazarin-de-turron.html)
+  * [Панна-котта лайм базилик с клубникой](https://mars9n9.github.io/cakes/Десерты%20на%20тарелке/pannacotta.html)
   * [Семифреддо клубника-жасмин](https://mars9n9.github.io/cakes/Десерты%20на%20тарелке/semifreddo.html)
   * [Теплый десерт со сливами](https://mars9n9.github.io/cakes/Десерты%20на%20тарелке/teplyy-desert-so-slivami.html)
 
@@ -147,6 +140,7 @@
   * [Карамель из глинтвейна](https://mars9n9.github.io/cakes/Конфеты/karamel-iz-glintveyna.html)
   * [Клюква в сахаре](https://mars9n9.github.io/cakes/Конфеты/klyukva-v-sakhare.html)
   * [Мандариновые дольки](https://mars9n9.github.io/cakes/Конфеты/mandarinovye-dolki.html)
+  * [Мармелад из тёмной сливы с каркадэ](https://mars9n9.github.io/cakes/Конфеты/marmelad-iz-temnoy-slivy-s-karkade.html)
   * [Маршмеллоу (гимов)](https://mars9n9.github.io/cakes/Конфеты/marshmellou-gimov.html)
   * [Монтелимарская нуга](https://mars9n9.github.io/cakes/Конфеты/montelimarskaya-nuga.html)
   * [Nougat blanc de Montelimar, белая Монтелимарская нуга](https://mars9n9.github.io/cakes/Конфеты/nougat-blanc-de-montelimar.html)
@@ -154,10 +148,25 @@
   * [Солёная карамель](https://mars9n9.github.io/cakes/Конфеты/solenaya-karamel.html)
   * [Трюфели с солью и перцем](https://mars9n9.github.io/cakes/Конфеты/tryufeli-s-solyu-i-pertsem.html)
 
+* Конфитюры
+  * [Апельсиновый (или лимонный) конфитюр](https://mars9n9.github.io/cakes/Конфитюры/apelsinovyy-ili-limonnyy-konfityur.html)
+  * [Джемы и конфитюры](https://mars9n9.github.io/cakes/Конфитюры/dzhemy-i-konfityury.html)
+  * [Фруктовый кули](https://mars9n9.github.io/cakes/Конфитюры/fruktovyy-kuli.html)
+  * [Клубничный конфитюр с базиликом](https://mars9n9.github.io/cakes/Конфитюры/klubnichnyy-konfityur-s-bazilikom.html)
+  * [Конфитюр из абрикосов с розмарином](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-abrikosov-s-rozmarinom.html)
+  * [Конфитюр из инжира с вермутом](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-inzhira-s-vermutom.html)
+  * [Конфитюр из клубники с базиликом](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-klubniki-s-bazilikom.html)
+  * [Конфитюр из манго и маракуйи](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-mango-i-marakuyi.html)
+  * [Конфитюр из сладкого перца](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-sladkogo-pertsa.html)
+  * [Конфитюр из слив с бренди](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-sliv-s-brendi.html)
+  * [Конфитюр из томатов](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-tomatov.html)
+  * [Конфитюр из вишни с вербеной](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-vishni-s-verbenoy.html)
+  * [Луковый конфитюр](https://mars9n9.github.io/cakes/Конфитюры/lukovyy-konfityur.html)
+  * [Пастила из айвы (Codonyat)](https://mars9n9.github.io/cakes/Конфитюры/pastila-iz-ayvy-codonyat.html)
+  * [Тыквенный конфитюр (Cabello de Angel)](https://mars9n9.github.io/cakes/Конфитюры/tykvennyy-konfityur-cabello-de-angel.html)
+
 * Макарон
   * [Ганаш из ванили (макарон)](https://mars9n9.github.io/cakes/Макарон/ganash-iz-vanili.html)
-  * [Les Macarons, часть 2. Про начинки](https://mars9n9.github.io/cakes/Макарон/les-macarons-chast-2-pro-nachinki.html)
-  * [Les Macarons работа над ошибками](https://mars9n9.github.io/cakes/Макарон/les-macarons-rabota-nad-oshibkami.html)
   * [Тарталетка «100% Шоколад» (макарон)](https://mars9n9.github.io/cakes/Макарон/mak-tartaletka-100-shokolad.html)
   * [Макарон Экзотический](https://mars9n9.github.io/cakes/Макарон/makaron-ekzoticheskiy.html)
   * [Макарон Груша и голубой сыр](https://mars9n9.github.io/cakes/Макарон/makaron-grusha-i-goluboy-syr.html)
@@ -165,9 +174,6 @@
   * [Макарон Клубникабазилик](https://mars9n9.github.io/cakes/Макарон/makaron-klubnika-bazilik.html)
   * [Макарон Лаванда-Малина](https://mars9n9.github.io/cakes/Макарон/makaron-lavanda-malina.html)
   * [Макарон лаймбазилик](https://mars9n9.github.io/cakes/Макарон/makaron-laym-bazilik.html)
-  * [Макарон на французской меренге](https://mars9n9.github.io/cakes/Макарон/makaron-na-frantsuzskoy-merenge.html)
-  * [Макарон на итальянской меренге](https://mars9n9.github.io/cakes/Макарон/makaron-na-italyanskoy-merenge.html)
-  * [Макарон с низким содержанием сахара](https://mars9n9.github.io/cakes/Макарон/makaron-s-nizkim-soderzhaniem-sakhara.html)
   * [Макарон Sacher](https://mars9n9.github.io/cakes/Макарон/makaron-sacher.html)
   * [Макарон Утка-Моле](https://mars9n9.github.io/cakes/Макарон/makaron-utka-mole.html)
   * [Макарон “Вальдорф”](https://mars9n9.github.io/cakes/Макарон/makaron-valdorf.html)
@@ -364,13 +370,10 @@
 * Шоколад
   * [Конфеты Mediant](https://mars9n9.github.io/cakes/Шоколад/konfety-mediant.html)
   * [Корпусные конфеты](https://mars9n9.github.io/cakes/Шоколад/korpusnye-konfety.html)
-  * [Краски на основе шоколада](https://mars9n9.github.io/cakes/Шоколад/kraski-na-osnove-shokolada.html)
   * [Нарезные конфеты и обливание вручную](https://mars9n9.github.io/cakes/Шоколад/nareznye-konfety-i-oblivanie-vruchnuyu.html)
-  * [Пластичный шоколад](https://mars9n9.github.io/cakes/Шоколад/plastichnyy-shokolad.html)
   * [Шоколадная плитка с начинкой](https://mars9n9.github.io/cakes/Шоколад/shokoladnaya-plitka-s-nachinkoy.html)
   * [Шоколадные «леденцы»](https://mars9n9.github.io/cakes/Шоколад/shokoladnye-ledentsy.html)
   * [Шоколадные скалы](https://mars9n9.github.io/cakes/Шоколад/shokoladnye-skaly.html)
-  * [Введение в работу с шоколадом](https://mars9n9.github.io/cakes/Шоколад/vvedenie-v-rabotu-s-shokoladom.html)
 
 * Эклеры
   * [Кофейные эклеры](https://mars9n9.github.io/cakes/Эклеры/eklery-kofeynye.html)
