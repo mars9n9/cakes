@@ -13,6 +13,26 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
   {% include head-custom.html %}
+  <style>
+    details.recipe-part {
+      margin: 0.4rem 0 0.9rem;
+      padding: 0.45rem 0.8rem;
+      border-left: 3px solid #ebc388;
+      background: #fffaf2;
+    }
+    details.recipe-part summary {
+      cursor: pointer;
+      color: #6b4f24;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    details.recipe-part .recipe-part-body {
+      margin-top: 0.45rem;
+    }
+    details.recipe-part .recipe-part-body > :last-child {
+      margin-bottom: 0;
+    }
+  </style>
 </head>
 
 <body>
@@ -45,6 +65,108 @@
           Pages</a>.</span>
     </footer>
   </main>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll('a.part[href]'));
+      if (!links.length) return;
+
+      var cache = new Map();
+
+      function normalize(text) {
+        return (text || '')
+          .replace(/\s+/g, ' ')
+          .trim()
+          .replace(/[.:]+$/, '')
+          .toLowerCase();
+      }
+
+      function fetchDoc(url) {
+        if (!cache.has(url)) {
+          cache.set(url, fetch(url).then(function (res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.text();
+          }).then(function (html) {
+            return new DOMParser().parseFromString(html, 'text/html');
+          }));
+        }
+        return cache.get(url);
+      }
+
+      function extractPreparation(doc, section) {
+        var root = doc.querySelector('main') || doc.body;
+        if (!root) return null;
+
+        var headings = root.querySelectorAll('h1, h2, h3, h4, h5, h6');
+        var prepHeading = null;
+        for (var i = 0; i < headings.length; i++) {
+          if (normalize(headings[i].textContent) === 'приготовление') {
+            prepHeading = headings[i];
+            break;
+          }
+        }
+        if (!prepHeading) return null;
+
+        var level = parseInt(prepHeading.tagName.charAt(1), 10);
+        var nodes = [];
+        var cur = prepHeading.nextElementSibling;
+        while (cur) {
+          if (/^H[1-6]$/.test(cur.tagName) && parseInt(cur.tagName.charAt(1), 10) <= level) {
+            break;
+          }
+          if (cur.tagName === 'FOOTER') break;
+          nodes.push(cur);
+          cur = cur.nextElementSibling;
+        }
+        if (!nodes.length) return null;
+
+        if (!section) {
+          var frag = document.createDocumentFragment();
+          nodes.forEach(function (n) { frag.appendChild(n.cloneNode(true)); });
+          return frag;
+        }
+
+        var target = normalize(section);
+        for (var j = 0; j < nodes.length; j++) {
+          var el = nodes[j];
+          var first = el.firstElementChild;
+          if (first && (first.tagName === 'STRONG' || first.tagName === 'B')) {
+            if (normalize(first.textContent) === target) {
+              var sectionFrag = document.createDocumentFragment();
+              sectionFrag.appendChild(el.cloneNode(true));
+              return sectionFrag;
+            }
+          }
+        }
+        return null;
+      }
+
+      links.forEach(function (link) {
+        var section = link.getAttribute('data-section') || '';
+        fetchDoc(link.href).then(function (doc) {
+          var content = extractPreparation(doc, section);
+          if (!content) return;
+
+          var details = document.createElement('details');
+          details.className = 'recipe-part';
+
+          var summary = document.createElement('summary');
+          summary.textContent = 'Показать приготовление: ' + link.textContent.trim();
+          details.appendChild(summary);
+
+          var body = document.createElement('div');
+          body.className = 'recipe-part-body';
+          body.appendChild(content);
+          details.appendChild(body);
+
+          var host = link.closest('p, li') || link;
+          host.insertAdjacentElement('afterend', details);
+        }).catch(function () {
+          // Keep standard clickable link as fallback
+        });
+      });
+    })();
+  </script>
 </body>
 
 </html>
