@@ -1,6 +1,6 @@
 # Les Macarons, часть 2. Про начинки
 
-![Les Macarons, часть 2. Про начинки](../pics/les-macarons-chast-2-pro-nachinki.jpg)
+![Les Macarons, часть 2. Про начинки](../../pics/les-macarons-chast-2-pro-nachinki.jpg)
 
 #### Приготовление
 

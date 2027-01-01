@@ -1,6 +1,6 @@
 # Les Macarons работа над ошибками
 
-![Les Macarons работа над ошибками](../pics/les-macarons-rabota-nad-oshibkami.jpg)
+![Les Macarons работа над ошибками](../../pics/les-macarons-rabota-nad-oshibkami.jpg)
 
 #### Ингредиенты
 
