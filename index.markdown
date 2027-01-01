@@ -92,7 +92,7 @@
     * [Фруктовый мусс для современного торта](https://mars9n9.github.io/cakes/Базовый/Муссы/fruktovyy-muss-dlya-sovremennogo-torta.html)
     * [Шоколадный мусс](https://mars9n9.github.io/cakes/Базовый/Муссы/shokoladnyy-muss.html)
     * [Шоколадный мусс pâte à bomb](https://mars9n9.github.io/cakes/Базовый/Муссы/shokoladnyy-muss-pate-a-bombe.html)
-  * Песочное тесто
+  * [Песочное тесто](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/ix.html)
     * [Песочное тесто для тартов (бризе)](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/pesochnoe-testo-dlya-tartov.html)
     * [Сабле без глютена](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/sable-bez-glyutena.html)
     * [Сабле на масле «помада»](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/sable-na-masle-pomada.html)
