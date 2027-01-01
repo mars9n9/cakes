@@ -380,7 +380,6 @@
 * Эклеры
   * [Клубничные эклеры с лимонным тимьяном](https://mars9n9.github.io/cakes/Эклеры/klubnichnye-eklery-s-limonnym-timyanom.html)
   * [Кофейно-карамельные эклеры](https://mars9n9.github.io/cakes/Эклеры/kofeyno-karamelnye-eklery.html)
-  * [Кофейные эклеры](https://mars9n9.github.io/cakes/Эклеры/eklery-kofeynye.html)
   * [Перевернутый эклер. Подражание Bubó](https://mars9n9.github.io/cakes/Эклеры/perevernutyy-ekler-podrazhanie-bub.html)
   * [Фисташковые эклеры](https://mars9n9.github.io/cakes/Эклеры/fistashkovye-eklery.html)
   * [Шоколадные эклеры](https://mars9n9.github.io/cakes/Эклеры/shokoladnye-eklery.html)
