@@ -153,6 +153,7 @@
 * Конфитюры
   * [Апельсиновый (или лимонный) конфитюр](https://mars9n9.github.io/cakes/Конфитюры/apelsinovyy-ili-limonnyy-konfityur.html)
   * [Джемы и конфитюры](https://mars9n9.github.io/cakes/Конфитюры/dzhemy-i-konfityury.html)
+  * [Желе из малины](https://mars9n9.github.io/cakes/Конфитюры/zhele-iz-maliny.html)
   * [Клубничный конфитюр с базиликом](https://mars9n9.github.io/cakes/Конфитюры/klubnichnyy-konfityur-s-bazilikom.html)
   * [Конфитюр из абрикосов с розмарином](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-abrikosov-s-rozmarinom.html)
   * [Конфитюр из вишни с вербеной](https://mars9n9.github.io/cakes/Конфитюры/konfityur-iz-vishni-s-verbenoy.html)
