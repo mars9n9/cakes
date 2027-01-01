@@ -251,6 +251,7 @@
   * [Шоколад для чуррос](https://mars9n9.github.io/cakes/Разное/chocolate-dip.html)
 
 * Рулеты
+  * [Кофейно-ореховый рулет (Полено Кофе-Карамель)](https://mars9n9.github.io/cakes/Рулеты/coffee-nut-roll-cake.html)
   * [Меренговый рулет](https://mars9n9.github.io/cakes/Рулеты/merengovyy-rulet.html)
   * [Рулет с яблоками и корицей](https://mars9n9.github.io/cakes/Рулеты/apple-roll-cake.html)
   * [Рулет “Мандариновый лес”](https://mars9n9.github.io/cakes/Рулеты/rulet-mandarinovyy-les.html)
@@ -338,12 +339,14 @@
   * [Торт Banoffee Pie](https://mars9n9.github.io/cakes/Торты/banoffee-pie.html)
   * [Торт Fraisier](https://mars9n9.github.io/cakes/Торты/fraisier.html)
   * [Торт Fraisier](https://mars9n9.github.io/cakes/Торты/tort-fraisier.html)
+  * [Торт Moka](https://mars9n9.github.io/cakes/Торты/moka.html)
   * [Торт Moka](https://mars9n9.github.io/cakes/Торты/tort-moka.html)
   * [Торт Noche Jerezana Guinness](https://mars9n9.github.io/cakes/Торты/noche-jerezana.html)
   * [Торт Opéra](https://mars9n9.github.io/cakes/Торты/opera.html)
   * [Торт Opéra](https://mars9n9.github.io/cakes/Торты/tort-opera.html)
   * [Торт Sacher](https://mars9n9.github.io/cakes/Торты/sacher.html)
   * [Торт Sacher](https://mars9n9.github.io/cakes/Торты/tort-sacher.html)
+  * [Торт «Дакуаз» с ягодами](https://mars9n9.github.io/cakes/Торты/dacquois-berry.html)
   * [Торт «Маковое поле»](https://mars9n9.github.io/cakes/Торты/makovoe-pole.html)
   * [Торт «Мандала»](https://mars9n9.github.io/cakes/Торты/tort-mandala.html)
   * [Торт «Чёрный лес»](https://mars9n9.github.io/cakes/Торты/black-forest.html)
