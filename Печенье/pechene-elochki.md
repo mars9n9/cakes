@@ -21,6 +21,6 @@
 
 Выпекать при 135-140ºС 18-20 минут. Остудить.
 
-Покрыть глазурью ([Королевская глазурь (айсинг)](https://mars9n9.github.io/cakes/Глазури/korolevskaya-glazur-aysing.html)).
+Покрыть глазурью ([Королевская глазурь (айсинг)](https://mars9n9.github.io/cakes/Базовый/Глазури/korolevskaya-glazur-aysing.html)).
 
 _Автор: Мария Селянина_

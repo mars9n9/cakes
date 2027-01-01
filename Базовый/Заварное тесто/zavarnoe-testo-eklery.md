@@ -1,6 +1,6 @@
 # Заварное тесто. Эклеры
 
-![Заварное тесто. Эклеры](../pics/zavarnoe-testo-eklery.jpg)
+![Заварное тесто. Эклеры](../../pics/zavarnoe-testo-eklery.jpg)
 
 #### Ингредиенты
 

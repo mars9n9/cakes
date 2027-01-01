@@ -1,6 +1,6 @@
 # Как сделать фисташковую пасту
 
-![Как сделать фисташковую пасту](../pics/kak-sdelat-fistashkovuyu-pastu.jpg)
+![Как сделать фисташковую пасту](../../pics/kak-sdelat-fistashkovuyu-pastu.jpg)
 
 #### Ингредиенты
 

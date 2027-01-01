@@ -1,6 +1,6 @@
 # Украшения из листьев
 
-![Украшения из листьев](../pics/ukrasheniya-iz-listev.jpg)
+![Украшения из листьев](../../pics/ukrasheniya-iz-listev.jpg)
 
 #### Приготовление
 

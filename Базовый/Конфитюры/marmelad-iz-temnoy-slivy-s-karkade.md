@@ -1,6 +1,6 @@
 # Мармелад из тёмной сливы с каркадэ
 
-![Мармелад из тёмной сливы с каркадэ](../pics/marmelad-iz-temnoy-slivy-s-karkade.jpg)
+![Мармелад из тёмной сливы с каркадэ](../../pics/marmelad-iz-temnoy-slivy-s-karkade.jpg)
 
 #### Ингредиенты
 

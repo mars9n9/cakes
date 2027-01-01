@@ -1,6 +1,6 @@
 # Глазури 2. Нейтральная глазурь
 
-![Глазури 2. Нейтральная глазурь](../pics/glazuri-2-neytralnaya-glazur.jpg)
+![Глазури 2. Нейтральная глазурь](../../pics/glazuri-2-neytralnaya-glazur.jpg)
 
 #### Ингредиенты
 

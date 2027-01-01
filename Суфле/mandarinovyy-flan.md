@@ -15,7 +15,7 @@
 
 **для декора (опц.):**
 
-* [мандариновая панна-котта](https://mars9n9.github.io/cakes/Суфле/mandarinovaya-panna-kotta.html)
+* [мандариновая панна-котта](https://mars9n9.github.io/cakes/Базовый/Муссы/mandarinovaya-panna-kotta.html)
 * мандариновая цедра
 
 #### Приготовление

@@ -1,6 +1,6 @@
 # Pain de gênes и немножко о бисквитах
 
-![Pain de gênes и немножко о бисквитах](../pics/pain-de-g-nes-i-nemnozhko-o-biskvitakh.jpg)
+![Pain de gênes и немножко о бисквитах](../../pics/pain-de-g-nes-i-nemnozhko-o-biskvitakh.jpg)
 
 #### Ингредиенты
 
