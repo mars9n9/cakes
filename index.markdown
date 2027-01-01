@@ -47,8 +47,6 @@
     * [Шифоновый бисквит](https://mars9n9.github.io/cakes/Базовый/Бисквиты/chiffon.html)
     * [Шоколадный бисквит без муки](https://mars9n9.github.io/cakes/Базовый/Бисквиты/flourless-chocolate.html)
   * Глазури
-    * [Глазури 2. Нейтральная глазурь](https://mars9n9.github.io/cakes/Базовый/Глазури/neytralnaya-glazur.html)
-    * [Глазурь на базе шоколада](https://mars9n9.github.io/cakes/Базовый/Глазури/glazur-na-baze-shokolada.html)
     * [Зеркальная глазурь на пектине. Веганская](https://mars9n9.github.io/cakes/Базовый/Глазури/mirror_vegan.html)
     * [Зеркальная глазурь на шоколаде](https://mars9n9.github.io/cakes/Базовый/Глазури/zerkalnaya-glazur-na-shokolade.html)
     * [Королевская глазурь (айсинг)](https://mars9n9.github.io/cakes/Базовый/Глазури/korolevskaya-glazur-aysing.html)
@@ -58,7 +56,6 @@
     * [Круассан](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/kruassan.html)
   * [Заварное тесто](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/ix.html)
     * [Заварное тесто для эклеров](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/eclair.html)
-    * [Заварное тесто. Эклеры](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/zavarnoe-testo-eklery.html)
     * [Классическое заварное тесто на воде](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/zavarnoe-testo-na-vode.html)
     * [Кракелин (Craquelin)](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/craquelin.html)
   * [Кексы](https://mars9n9.github.io/cakes/Базовый/Кексы/ix.html)
