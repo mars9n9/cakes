@@ -96,7 +96,7 @@
     * [Сабле без глютена](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/sable-bez-glyutena.html)
     * [Сабле на масле «помада»](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/sable-na-masle-pomada.html)
     * [Сабле на холодном масле](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/sable-na-kholodnom-masle.html)
-  * Слоеное тесто
+  * [Слоеное тесто](https://mars9n9.github.io/cakes/Базовый/Слоеное%20тесто/ix.html)
     * [Инвертированное слоеное тесто](https://mars9n9.github.io/cakes/Базовый/Слоеное%20тесто/invertirovannoe-sloenoe-testo.html)
     * [Классическое слоеное тесто](https://mars9n9.github.io/cakes/Базовый/Слоеное%20тесто/klassicheskoe-sloenoe-testo.html)
   * Шоколад
