@@ -39,7 +39,7 @@
     * [Бисквит Эммануэль](https://mars9n9.github.io/cakes/Базовый/Бисквиты/emmanuel.html)
     * [Шоколадный бисквит без муки](https://mars9n9.github.io/cakes/Базовый/Бисквиты/flourless-chocolate.html)
     * [Бисквит Женуаз](https://mars9n9.github.io/cakes/Базовый/Бисквиты/genoise.html)
-    * [Бисквит из фундука](https://mars9n9.github.io/cakes/Базовый/Бисквиты/hazelnut-noisette.html)
+    * [Бисквит из фундука (бисквит нуазет)](https://mars9n9.github.io/cakes/Базовый/Бисквиты/hazelnut-noisette.html)
     * [Бисквит Джоконда](https://mars9n9.github.io/cakes/Базовый/Бисквиты/joconde.html)
     * [Бисквит Магдалена с базиликом или мятой](https://mars9n9.github.io/cakes/Базовый/Бисквиты/magdalena-basil-mint.html)
     * [Pain de gênes и немножко о бисквитах](https://mars9n9.github.io/cakes/Базовый/Бисквиты/pain-de-genes%20copy.html)
@@ -95,6 +95,8 @@
     * [Йогуртовый мусс](https://mars9n9.github.io/cakes/Базовый/Муссы/yogurtovyy-muss.html)
   * Песочное тесто
     * [Песочное тесто для тартов](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/pesochnoe-testo-dlya-tartov.html)
+    * [Сабле без глютена](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/sable-bez-glyutena.html)
+    * [Сабле на масле “помада”](https://mars9n9.github.io/cakes/Базовый/Песочное%20тесто/sable-na-masle-pomada.html)
   * Слоеное тесто
     * [Инвертированное слоеное тесто](https://mars9n9.github.io/cakes/Базовый/Слоеное%20тесто/invertirovannoe-sloenoe-testo.html)
     * [Классическое слоеное тесто](https://mars9n9.github.io/cakes/Базовый/Слоеное%20тесто/klassicheskoe-sloenoe-testo.html)
@@ -280,8 +282,6 @@
   * [Из закромов. Лимонные птифуры с розмарином и обещанное тесто сабле](https://mars9n9.github.io/cakes/Тарты/limonnye-ptifury-s-rozmarinom.html)
   * [Линцерская тарталетка](https://mars9n9.github.io/cakes/Тарты/lintserskaya-tartaletka.html)
   * [Парижский Флан](https://mars9n9.github.io/cakes/Тарты/parizhskiy-flan.html)
-  * [Сабле без глютена](https://mars9n9.github.io/cakes/Тарты/sable-bez-glyutena.html)
-  * [Сабле на масле “помада”](https://mars9n9.github.io/cakes/Тарты/sable-na-masle-pomada.html)
   * [Шоколадная тарталетка](https://mars9n9.github.io/cakes/Тарты/shokoladnaya-tartaletka.html)
   * [Шоколадный тарт с облепихой](https://mars9n9.github.io/cakes/Тарты/shokoladnyy-tart-s-oblepikhoy.html)
   * [Тарт Bourdaloue](https://mars9n9.github.io/cakes/Тарты/tart-bourdaloue.html)
