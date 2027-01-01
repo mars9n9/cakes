@@ -323,7 +323,6 @@
   * [Малиновый Захер](https://mars9n9.github.io/cakes/Торты/malinovyy-zakher.html)
   * [Мильфей с белым шоколадом и клубникой 2.0](https://mars9n9.github.io/cakes/Торты/milfey-s-belym-shokoladom-i-klubnikoy-2-0.html)
   * [Мильфей с кремом Дипломат и ягодами](https://mars9n9.github.io/cakes/Торты/milfey-s-kremom-diplomat-i-yagodami.html)
-  * [Мильфёй](https://mars9n9.github.io/cakes/Торты/milfey.html)
   * [Муссовая яблочная шарлотка рецепт Kirsten Tibballs](https://mars9n9.github.io/cakes/Торты/apple-mousse-kirstentibballs.html)
   * [Опера](https://mars9n9.github.io/cakes/Торты/opera.html)
   * [Опера с зеленым чаем](https://mars9n9.github.io/cakes/Торты/opera-s-zelenym-chaem.html)
