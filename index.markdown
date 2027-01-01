@@ -56,9 +56,11 @@
   * Дрожжевое тесто
     * [briosh](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/briosh.html)
     * [Круассан](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/kruassan.html)
-  * Заварное тесто
+  * [Заварное тесто](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/ix.html)
+    * [Заварное тесто для эклеров](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/eclair.html)
     * [Заварное тесто. Эклеры](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/zavarnoe-testo-eklery.html)
-    * [Эклеры](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/eclair.html)
+    * [Классическое заварное тесто на воде](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/zavarnoe-testo-na-vode.html)
+    * [Кракелин (Craquelin)](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/craquelin.html)
   * [Кексы](https://mars9n9.github.io/cakes/Базовый/Кексы/ix.html)
     * [Базовый рецепт для кекса](https://mars9n9.github.io/cakes/Базовый/Кексы/bazovyy-retsept-dlya-keksa.html)
     * [Канеле](https://mars9n9.github.io/cakes/Базовый/Кексы/kanele.html)
@@ -238,7 +240,7 @@
   * [Пирожные Шу “Яблочный крамбл”](https://mars9n9.github.io/cakes/Пирожные/pirozhnye-shu-yablochnyy-krambl.html)
   * [Пирожные шу "Тропические" манго, маракуйя и кокос](https://mars9n9.github.io/cakes/Пирожные/pirozhnye-shu-tropicheskie-mango-marakuyya-i-kokos.html)
   * [Шоколадноимбирные пирожные](https://mars9n9.github.io/cakes/Пирожные/shokoladno-imbirnye-pirozhnye.html)
-  * [Шукетты (Chouqette)](https://mars9n9.github.io/cakes/Пирожные/shuketty-chouqette.html)
+  * [Шукетты (Chouqettes)](https://mars9n9.github.io/cakes/Пирожные/shuketty-chouqette.html)
 
 * Разное
   * [Домашний творог для выпечки](https://mars9n9.github.io/cakes/Разное/tvorog.html)
@@ -311,7 +313,6 @@
   * [After Eight 2.0 и маленький бонус](https://mars9n9.github.io/cakes/Торты/after-eight-2-0.html)
   * [Esterházy, вариант окончательный](https://mars9n9.github.io/cakes/Торты/esterhazy.html)
   * [panda in shell](https://mars9n9.github.io/cakes/Торты/panda-in-shell.html)
-  * [Paris-Brest](https://mars9n9.github.io/cakes/Торты/paris-brest.html)
   * [ParisBrest Ispahan (подражание Эрме)](https://mars9n9.github.io/cakes/Торты/paris-brest-ispahan-podrazhanie-erme.html)
   * [Блинный торт сюзетт](https://mars9n9.github.io/cakes/Торты/blinnyy-tort-syuzett.html)
   * [Блины на кипятке (Блинный торт)](https://mars9n9.github.io/cakes/Торты/blinnyy-tort.html)
@@ -328,6 +329,7 @@
   * [Муссовая яблочная шарлотка рецепт Kirsten Tibballs](https://mars9n9.github.io/cakes/Торты/apple-mousse-kirstentibballs.html)
   * [Опера](https://mars9n9.github.io/cakes/Торты/opera.html)
   * [Опера с зеленым чаем](https://mars9n9.github.io/cakes/Торты/opera-s-zelenym-chaem.html)
+  * [Пари-Брест (Paris-Brest)](https://mars9n9.github.io/cakes/Торты/paris-brest.html)
   * [Пирог шпинат-ваниль-лимон](https://mars9n9.github.io/cakes/Торты/pirog-shpinat-vanil-limon.html)
   * [Пирожное брауни ирландская бомба](https://mars9n9.github.io/cakes/Торты/pirozhnoe-brauni-irlandskaya-bomba.html)
   * [Пирожное “Oreo”](https://mars9n9.github.io/cakes/Торты/oreo.html)
