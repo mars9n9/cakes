@@ -1,6 +1,6 @@
 # Клубничный конфитюр с базиликом
 
-![Клубничный конфитюр с базиликом](../../pics/klubnichnyy-konfityur-s-bazilikom.jpg)
+![Клубничный конфитюр с базиликом](../pics/klubnichnyy-konfityur-s-bazilikom.jpg)
 
 #### Ингредиенты
 
