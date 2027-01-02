@@ -318,7 +318,6 @@
   * [Блины на кипятке (Блинный торт)](https://mars9n9.github.io/cakes/Торты/blinnyy-tort.html)
   * [Вашрен (Vacherin)](https://mars9n9.github.io/cakes/Торты/vacherin.html)
   * [Грушевая Шарлотт (Charlotte aux Poires)](https://mars9n9.github.io/cakes/Торты/charlotte-poires.html)
-  * [Классическое рождественское полено](https://mars9n9.github.io/cakes/Торты/klassicheskoe-rozhdestvenskoe-poleno.html)
   * [Клубничный Сан-Оноре](https://mars9n9.github.io/cakes/Торты/klubnichnyy-san-onore.html)
   * [Клубничный мохито 3.0](https://mars9n9.github.io/cakes/Торты/klubnichnyy-mokhito-3-0.html)
   * [Малиновый Захер](https://mars9n9.github.io/cakes/Торты/malinovyy-zakher.html)
