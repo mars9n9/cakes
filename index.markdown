@@ -119,7 +119,6 @@
   * [Теплый десерт со сливами](https://mars9n9.github.io/cakes/Десерты%20на%20тарелке/teplyy-desert-so-slivami.html)
 
 * Кексы
-  * [Баба “Трес Лечес”](https://mars9n9.github.io/cakes/Кексы/baba-tres-leches.html)
   * [Испанский яблочный пирог с ромом \| Pastel de manzana con ron](https://mars9n9.github.io/cakes/Кексы/pastel_de_manzana.html)
   * [Капкейк «Tiramisu»](https://mars9n9.github.io/cakes/Кексы/kapkeyk-tiramisu.html)
   * [Капкейк «Гиннесс»](https://mars9n9.github.io/cakes/Кексы/kapkeyk-ginness.html)
@@ -270,6 +269,7 @@
 
 * Сдобная выпечка
   * [Английские крестовые булочки. English hot cross buns](https://mars9n9.github.io/cakes/Сдобная%20выпечка/cross-buns.html)
+  * [Баба “Трес Лечес”](https://mars9n9.github.io/cakes/Сдобная%20выпечка/baba-tres-leches.html)
   * [Бриоши с кремом и яблоками](https://mars9n9.github.io/cakes/Сдобная%20выпечка/brioshi-s-kremom-i-yablokami.html)
   * [Бриошь маритоццо “клубника, базилик, бальзамик”](https://mars9n9.github.io/cakes/Сдобная%20выпечка/briosh-maritotstso-klubnika-bazilik-balzamik.html)
   * [Дрожжевой штоллен (эльзасская версия) \| Christollen](https://mars9n9.github.io/cakes/Сдобная%20выпечка/christollen.html)
