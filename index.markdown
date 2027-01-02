@@ -129,7 +129,6 @@
   * [Кекс с грушами, белым шоколадом и тимьяном](https://mars9n9.github.io/cakes/Кексы/pear-white-chocolate.html)
   * [Кекс с лимоном, лимончелло и имбирем](https://mars9n9.github.io/cakes/Кексы/keks-s-limonom-limonchello-i-imbirem.html)
   * [Кекс с сухофруктами](https://mars9n9.github.io/cakes/Кексы/keks-s-sukhofruktami.html)
-  * [Количество масла в магдаленах (заметка)](https://mars9n9.github.io/cakes/Кексы/kolichestvo-masla-v-magdalenakh.html)
   * [Матча кекс с малиной](https://mars9n9.github.io/cakes/Кексы/raspberry-matcha.html)
   * [Морковный кекс](https://mars9n9.github.io/cakes/Кексы/morkovnyy-keks.html)
   * [Перевернутый сливочный кекс с клубникой](https://mars9n9.github.io/cakes/Кексы/perevernutii-slivochnii-keks-s-klubnikoi.html)
@@ -177,8 +176,6 @@
 
 * Макарон
   * [Ванильные макарон](https://mars9n9.github.io/cakes/Макарон/vanilnye-makaron.html)
-  * [Взбитый ганаш и кремё из шоколада Guanaja](https://mars9n9.github.io/cakes/Макарон/vzbityy-ganash-i-kreme-guanaja.html)
-  * [Ганаш из ванили (макарон)](https://mars9n9.github.io/cakes/Макарон/ganash-iz-vanili.html)
   * [Макарон Sacher](https://mars9n9.github.io/cakes/Макарон/makaron-sacher.html)
   * [Макарон Груша и голубой сыр](https://mars9n9.github.io/cakes/Макарон/makaron-grusha-i-goluboy-syr.html)
   * [Макарон Клубникабазилик](https://mars9n9.github.io/cakes/Макарон/makaron-klubnika-bazilik.html)
