@@ -348,6 +348,7 @@
   * [Торт Moka](https://mars9n9.github.io/cakes/Торты/moka.html)
   * [Торт Noche Jerezana Guinness](https://mars9n9.github.io/cakes/Торты/noche-jerezana.html)
   * [Торт Opéra](https://mars9n9.github.io/cakes/Торты/opera.html)
+  * [Торт Rouge](https://mars9n9.github.io/cakes/Торты/tort-rouge.html)
   * [Торт Sacher](https://mars9n9.github.io/cakes/Торты/sacher.html)
   * [Торт «Дакуаз» с ягодами](https://mars9n9.github.io/cakes/Торты/dacquois-berry.html)
   * [Торт «Маковое поле»](https://mars9n9.github.io/cakes/Торты/makovoe-pole.html)
