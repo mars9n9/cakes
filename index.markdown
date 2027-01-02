@@ -11,6 +11,7 @@
     * [Крем Франжипан](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/frangipane.html)
     * [Крем Шантильи (взбитые сливки)](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/chantilly.html)
     * [Крем каталана](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/catalana.html)
+    * [Масляный крем (пат-а-бомб)](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/buttercream.html)
     * [Фруктовое cremeux](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/cremeux.html)
     * [Шантильи с желатином](https://mars9n9.github.io/cakes/Базовый/Базовые%20кремы/chantilly_mousse.html)
   * Базовые рецепты
