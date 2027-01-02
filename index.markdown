@@ -53,8 +53,8 @@
     * [Королевская глазурь (айсинг)](https://mars9n9.github.io/cakes/Базовый/Глазури/korolevskaya-glazur-aysing.html)
     * [Черная зеркальная глазурь](https://mars9n9.github.io/cakes/Базовый/Глазури/chernaya-zerkalnaya-glazur.html)
   * Дрожжевое тесто
-    * [Бриошь](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/briosh.html)
-    * [Круассан](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/kruassan.html)
+    * [Слоено-дрожжевое тесто (для круассанов)](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/kruassan.html)
+    * [Тесто для бриоши](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/briosh.html)
   * [Заварное тесто](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/ix.html)
     * [Заварное тесто для эклеров](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/eclair.html)
     * [Классическое заварное тесто на воде](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/zavarnoe-testo-na-vode.html)
@@ -270,11 +270,16 @@
   * [Бриоши с кремом и яблоками](https://mars9n9.github.io/cakes/Сдобная%20выпечка/brioshi-s-kremom-i-yablokami.html)
   * [Бриошь маритоццо “клубника, базилик, бальзамик”](https://mars9n9.github.io/cakes/Сдобная%20выпечка/briosh-maritotstso-klubnika-bazilik-balzamik.html)
   * [Дрожжевой штоллен (эльзасская версия) \| Christollen](https://mars9n9.github.io/cakes/Сдобная%20выпечка/christollen.html)
+  * [Классическая формовая бриошь](https://mars9n9.github.io/cakes/Сдобная%20выпечка/klassicheskaya-briosh.html)
+  * [Классический круассан](https://mars9n9.github.io/cakes/Сдобная%20выпечка/klassicheskiy-kruassan.html)
   * [Куглоф (Gugelhupf)](https://mars9n9.github.io/cakes/Сдобная%20выпечка/kuglof-gugelhupf.html)
+  * [Миндальный круассан](https://mars9n9.github.io/cakes/Сдобная%20выпечка/mindalnyy-kruassan.html)
+  * [Пан-шоколад](https://mars9n9.github.io/cakes/Сдобная%20выпечка/pan-shokolad.html)
   * [Роллы тыквенный латте](https://mars9n9.github.io/cakes/Сдобная%20выпечка/rolly-tykvennyy-latte.html)
   * [Ромовая баба](https://mars9n9.github.io/cakes/Сдобная%20выпечка/romovaya-baba.html)
   * [Ромовая баба “Клубничный Дайкири”](https://mars9n9.github.io/cakes/Сдобная%20выпечка/romovaya-baba-klubnichnyy-daykiri.html)
   * [Саварен](https://mars9n9.github.io/cakes/Сдобная%20выпечка/savaren.html)
+  * [Улитки с корицей и изюмом](https://mars9n9.github.io/cakes/Сдобная%20выпечка/ulitki-s-koritsey-i-izyumom.html)
   * [Шанежки с толоконной поливой и брусникой](https://mars9n9.github.io/cakes/Сдобная%20выпечка/shanezki.html)
 
 * Суфле
