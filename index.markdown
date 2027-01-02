@@ -52,6 +52,7 @@
     * [Зеркальная глазурь на пектине. Веганская](https://mars9n9.github.io/cakes/Базовый/Глазури/mirror_vegan.html)
     * [Зеркальная глазурь на шоколаде](https://mars9n9.github.io/cakes/Базовый/Глазури/zerkalnaya-glazur-na-shokolade.html)
     * [Королевская глазурь (айсинг)](https://mars9n9.github.io/cakes/Базовый/Глазури/korolevskaya-glazur-aysing.html)
+    * [Цветная зеркальная глазурь](https://mars9n9.github.io/cakes/Базовый/Глазури/tsvetnaya-zerkalnaya-glazur.html)
     * [Черная зеркальная глазурь](https://mars9n9.github.io/cakes/Базовый/Глазури/chernaya-zerkalnaya-glazur.html)
   * Дрожжевое тесто
     * [Слоено-дрожжевое тесто (для круассанов)](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/kruassan.html)
