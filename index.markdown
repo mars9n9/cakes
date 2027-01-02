@@ -66,7 +66,7 @@
     * [Финансье](https://mars9n9.github.io/cakes/Базовый/Кексы/finanse.html)
     * [Французские мадлен](https://mars9n9.github.io/cakes/Базовый/Кексы/frantsuzskie-madlen.html)
   * Кремы
-    * [Взбитый ганаш и кремё из шоколада Guanaja](https://mars9n9.github.io/cakes/Базовый/Кремы/vzbityy-ganash-i-kreme-guanaja.html)
+    * [Взбитый ганаш и кремё из черного шоколада 70%](https://mars9n9.github.io/cakes/Базовый/Кремы/vzbityy-ganash-i-kreme-guanaja.html)
     * [Ганаш из ванили (макарон)](https://mars9n9.github.io/cakes/Базовый/Кремы/ganash-iz-vanili.html)
     * [Карамельный крем с кофе](https://mars9n9.github.io/cakes/Базовый/Кремы/creme_caramel.html)
     * [Масляный крем с пралине](https://mars9n9.github.io/cakes/Базовый/Кремы/buttercream_praline.html)
