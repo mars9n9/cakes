@@ -53,7 +53,7 @@
     * [Королевская глазурь (айсинг)](https://mars9n9.github.io/cakes/Базовый/Глазури/korolevskaya-glazur-aysing.html)
     * [Черная зеркальная глазурь](https://mars9n9.github.io/cakes/Базовый/Глазури/chernaya-zerkalnaya-glazur.html)
   * Дрожжевое тесто
-    * [briosh](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/briosh.html)
+    * [Бриошь](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/briosh.html)
     * [Круассан](https://mars9n9.github.io/cakes/Базовый/Дрожжевое%20тесто/kruassan.html)
   * [Заварное тесто](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/ix.html)
     * [Заварное тесто для эклеров](https://mars9n9.github.io/cakes/Базовый/Заварное%20тесто/eclair.html)
