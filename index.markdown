@@ -22,6 +22,7 @@
     * [Кофейный экстракт](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/coffeextract.html)
     * [Крамбл](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/crumble.html)
     * [Марципан 50%](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/martsipan-50.html)
+    * [Масло нуазетт (beurre noisette)](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/beurre-noisette.html)
     * [Мягкая соленая карамель](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/caramel.html)
     * [Нейтральная глазурь](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/neutralglaze.html)
     * [Помадка – фондант (fondant)](https://mars9n9.github.io/cakes/Базовый/Базовые%20рецепты/fondant.html)
